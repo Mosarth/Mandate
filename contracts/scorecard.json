@@ -1,0 +1,289 @@
+{
+  "generatedAt": "2026-11-14T19:00:00Z",
+  "dataset": "Cached Pool Swap History (1,000 swap events)",
+  "disclaimer": "SIMULATION ON HISTORICAL DATA ONLY. Does not represent future returns or a financial promise.",
+  "strategies": [
+    {
+      "strategyName": "Mandate Conservative Yield",
+      "mandate": {
+        "tickLower": -120,
+        "tickUpper": 120,
+        "perfFeeBps": 1000,
+        "maxDrawdownBps": 800,
+        "slashBps": 5000
+      },
+      "initialDepositUSD": 100000.0,
+      "finalNAVUSD": 103967.37,
+      "netReturnPct": 3.97,
+      "totalTradingFeesUSD": 3478.75,
+      "totalCuratorPerfFeesUSD": 287.81,
+      "initialBondUSD": 5000.0,
+      "finalBondUSD": 5000.0,
+      "finalStatus": "Active",
+      "slashEvents": [],
+      "historySample": [
+        {
+          "timestamp": 1730000000,
+          "sharePrice": 0.9997,
+          "nav": 99966.02,
+          "hwm": 1.0
+        },
+        {
+          "timestamp": 1730060000,
+          "sharePrice": 1.0127,
+          "nav": 101271.9,
+          "hwm": 1.0
+        },
+        {
+          "timestamp": 1730120000,
+          "sharePrice": 0.9994,
+          "nav": 99947.75,
+          "hwm": 1.0003
+        },
+        {
+          "timestamp": 1730180000,
+          "sharePrice": 1.0108,
+          "nav": 101212.14,
+          "hwm": 1.0119
+        },
+        {
+          "timestamp": 1730240000,
+          "sharePrice": 1.0039,
+          "nav": 100520.27,
+          "hwm": 1.0119
+        },
+        {
+          "timestamp": 1730300000,
+          "sharePrice": 1.0111,
+          "nav": 101257.88,
+          "hwm": 1.0134
+        },
+        {
+          "timestamp": 1730360000,
+          "sharePrice": 1.0109,
+          "nav": 101242.21,
+          "hwm": 1.0134
+        },
+        {
+          "timestamp": 1730420000,
+          "sharePrice": 1.0118,
+          "nav": 101328.05,
+          "hwm": 1.0134
+        },
+        {
+          "timestamp": 1730480000,
+          "sharePrice": 1.018,
+          "nav": 101946.06,
+          "hwm": 1.0134
+        },
+        {
+          "timestamp": 1730540000,
+          "sharePrice": 1.0119,
+          "nav": 101418.23,
+          "hwm": 1.0203
+        },
+        {
+          "timestamp": 1730600000,
+          "sharePrice": 1.0245,
+          "nav": 102674.11,
+          "hwm": 1.0203
+        },
+        {
+          "timestamp": 1730660000,
+          "sharePrice": 1.0132,
+          "nav": 101604.75,
+          "hwm": 1.0259
+        },
+        {
+          "timestamp": 1730720000,
+          "sharePrice": 1.0286,
+          "nav": 103146.94,
+          "hwm": 1.0259
+        },
+        {
+          "timestamp": 1730780000,
+          "sharePrice": 0.9765,
+          "nav": 97923.27,
+          "hwm": 1.0259
+        },
+        {
+          "timestamp": 1730840000,
+          "sharePrice": 0.9795,
+          "nav": 98227.18,
+          "hwm": 1.0259
+        },
+        {
+          "timestamp": 1730900000,
+          "sharePrice": 0.9855,
+          "nav": 98831.46,
+          "hwm": 1.0259
+        },
+        {
+          "timestamp": 1730960000,
+          "sharePrice": 1.0231,
+          "nav": 102601.08,
+          "hwm": 1.0259
+        },
+        {
+          "timestamp": 1731020000,
+          "sharePrice": 1.0159,
+          "nav": 101880.08,
+          "hwm": 1.0259
+        },
+        {
+          "timestamp": 1731080000,
+          "sharePrice": 1.0347,
+          "nav": 103758.59,
+          "hwm": 1.0259
+        },
+        {
+          "timestamp": 1731140000,
+          "sharePrice": 1.0245,
+          "nav": 102735.08,
+          "hwm": 1.0259
+        }
+      ]
+    },
+    {
+      "strategyName": "Mandate Dynamic Alpha",
+      "mandate": {
+        "tickLower": -480,
+        "tickUpper": 480,
+        "perfFeeBps": 1500,
+        "maxDrawdownBps": 2000,
+        "slashBps": 5000
+      },
+      "initialDepositUSD": 100000.0,
+      "finalNAVUSD": 107643.34,
+      "netReturnPct": 7.64,
+      "totalTradingFeesUSD": 7137.45,
+      "totalCuratorPerfFeesUSD": 857.49,
+      "initialBondUSD": 5000.0,
+      "finalBondUSD": 5000.0,
+      "finalStatus": "Active",
+      "slashEvents": [],
+      "historySample": [
+        {
+          "timestamp": 1730000000,
+          "sharePrice": 0.9997,
+          "nav": 99966.02,
+          "hwm": 1.0
+        },
+        {
+          "timestamp": 1730060000,
+          "sharePrice": 1.0151,
+          "nav": 101506.72,
+          "hwm": 1.0
+        },
+        {
+          "timestamp": 1730120000,
+          "sharePrice": 1.0032,
+          "nav": 100369.64,
+          "hwm": 1.0027
+        },
+        {
+          "timestamp": 1730180000,
+          "sharePrice": 1.0155,
+          "nav": 101837.44,
+          "hwm": 1.0163
+        },
+        {
+          "timestamp": 1730240000,
+          "sharePrice": 1.0105,
+          "nav": 101337.1,
+          "hwm": 1.0163
+        },
+        {
+          "timestamp": 1730300000,
+          "sharePrice": 1.0193,
+          "nav": 102280.05,
+          "hwm": 1.0197
+        },
+        {
+          "timestamp": 1730360000,
+          "sharePrice": 1.0209,
+          "nav": 102444.24,
+          "hwm": 1.0197
+        },
+        {
+          "timestamp": 1730420000,
+          "sharePrice": 1.0238,
+          "nav": 102735.38,
+          "hwm": 1.0197
+        },
+        {
+          "timestamp": 1730480000,
+          "sharePrice": 1.0321,
+          "nav": 103566.78,
+          "hwm": 1.0199
+        },
+        {
+          "timestamp": 1730540000,
+          "sharePrice": 1.0261,
+          "nav": 103226.55,
+          "hwm": 1.0346
+        },
+        {
+          "timestamp": 1730600000,
+          "sharePrice": 1.0405,
+          "nav": 104675.73,
+          "hwm": 1.0346
+        },
+        {
+          "timestamp": 1730660000,
+          "sharePrice": 1.0307,
+          "nav": 103804.22,
+          "hwm": 1.0415
+        },
+        {
+          "timestamp": 1730720000,
+          "sharePrice": 1.0486,
+          "nav": 105609.45,
+          "hwm": 1.0415
+        },
+        {
+          "timestamp": 1730780000,
+          "sharePrice": 0.9966,
+          "nav": 100377.39,
+          "hwm": 1.0415
+        },
+        {
+          "timestamp": 1730840000,
+          "sharePrice": 0.9997,
+          "nav": 100688.92,
+          "hwm": 1.0415
+        },
+        {
+          "timestamp": 1730900000,
+          "sharePrice": 1.0059,
+          "nav": 101308.34,
+          "hwm": 1.0415
+        },
+        {
+          "timestamp": 1730960000,
+          "sharePrice": 1.0459,
+          "nav": 105352.07,
+          "hwm": 1.0423
+        },
+        {
+          "timestamp": 1731020000,
+          "sharePrice": 1.0411,
+          "nav": 104870.5,
+          "hwm": 1.0423
+        },
+        {
+          "timestamp": 1731080000,
+          "sharePrice": 1.0617,
+          "nav": 107051.6,
+          "hwm": 1.0483
+        },
+        {
+          "timestamp": 1731140000,
+          "sharePrice": 1.0533,
+          "nav": 106212.53,
+          "hwm": 1.0484
+        }
+      ]
+    }
+  ]
+}

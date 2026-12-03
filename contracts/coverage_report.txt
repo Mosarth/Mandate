@@ -1,0 +1,139 @@
+Compiler run successful with warnings:
+Warning (2072): Unused local variable.
+   --> test/Stage2.t.sol:131:10:
+    |
+131 |         (uint256 aliceShares,,) = vault.deposit(50 ether, 50 ether, alice);
+    |          ^^^^^^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+   --> test/Stage2.t.sol:160:31:
+    |
+160 |         (uint256 aliceShares, uint256 aliceUsed0, uint256 aliceUsed1) = vault.deposit(10 ether, 10 ether, alice);
+    |                               ^^^^^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+   --> test/Stage2.t.sol:160:51:
+    |
+160 |         (uint256 aliceShares, uint256 aliceUsed0, uint256 aliceUsed1) = vault.deposit(10 ether, 10 ether, alice);
+    |                                                   ^^^^^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+   --> test/Stage5.t.sol:264:27:
+    |
+264 |         (uint256 sharesB, uint256 rem0, uint256 rem1) = migrator.migrate(
+    |                           ^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+   --> test/Stage5.t.sol:264:41:
+    |
+264 |         (uint256 sharesB, uint256 rem0, uint256 rem1) = migrator.migrate(
+    |                                         ^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+   --> test/Stage6.t.sol:249:10:
+    |
+249 |         (uint256 attackerShares,,) = vault.deposit(1000, 1000, attacker);
+    |          ^^^^^^^^^^^^^^^^^^^^^^
+
+Analysing contracts...
+Running tests...
+
+Ran 2 tests for test/Stage0.t.sol:Stage0Test
+[PASS] test_Stage0_HookAddressHasCorrectFlags() (gas: 2407)
+[PASS] test_Stage0_InitializePoolWithHook() (gas: 195265)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 84.12ms (755.82µs CPU time)
+
+Ran 10 tests for test/Stage2.t.sol:Stage2Test
+[PASS] test_Stage2_CuratorRebalance_RevertsIfExceedsMaxPositions() (gas: 828470)
+[PASS] test_Stage2_CuratorRebalance_RevertsIfNotCurator() (gas: 41378)
+[PASS] test_Stage2_CuratorRebalance_RevertsIfOutOfMandateRange() (gas: 310327)
+[PASS] test_Stage2_CuratorRebalance_SuccessWithinMandate() (gas: 679705)
+[PASS] test_Stage2_DepositWithdraw_RoundTrip() (gas: 466047)
+[PASS] test_Stage2_FirstDeposit_MintsNormalizedSharesAndBurnsDeadShares() (gas: 243366)
+[PASS] test_Stage2_InflationAttackResistance() (gas: 537508)
+[PASS] test_Stage2_NAV_FairValueValuationAtTWAP() (gas: 793191)
+[PASS] test_Stage2_RoundingInFavorOfVault() (gas: 344087)
+[PASS] test_Stage2_Withdrawal_PullsActivePoolLiquidityProRata() (gas: 925220)
+Suite result: ok. 10 passed; 0 failed; 0 skipped; finished in 98.91ms (22.36ms CPU time)
+
+Ran 6 tests for test/Stage5.t.sol:Stage5Test
+[PASS] test_Stage5_Migrate_FromWindDownSource() (gas: 752594)
+[PASS] test_Stage5_Migrate_RevertsIfDestinationInWindDown() (gas: 388147)
+[PASS] test_Stage5_Migrate_RevertsIfTVLCapExceededInDestination() (gas: 7735583)
+[PASS] test_Stage5_Migrate_SuccessSamePool() (gas: 726194)
+[PASS] test_Stage5_Migrate_ViaVaultMigratorContract() (gas: 676789)
+[PASS] test_Stage5_Migrate_WithExitFee_WhenAboveHWM() (gas: 810925)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 90.35ms (20.90ms CPU time)
+
+Ran 7 tests for test/Stage4.t.sol:Stage4Test
+[PASS] test_Stage4_CuratorBondLockupAndWithdrawal() (gas: 276179)
+[PASS] test_Stage4_DepositRevertsIfTVLCapExceeded() (gas: 261066)
+[PASS] test_Stage4_DepositSucceedsWithinTVLCap() (gas: 307616)
+[PASS] test_Stage4_DrawdownBreach_SlashesBond_TransitionsToWindDown() (gas: 707708)
+[PASS] test_Stage4_FactoryEscrowsBondAndComputesTVLCap() (gas: 47657)
+[PASS] test_Stage4_InWindDown_DepositsAndRebalancesDisabled() (gas: 567605)
+[PASS] test_Stage4_InWindDown_FollowerCanWithdrawWithZeroExitFee() (gas: 472641)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 80.91ms (15.00ms CPU time)
+
+Ran 6 tests for test/Stage3.t.sol:Stage3Test
+[PASS] testFuzz_Stage3_FeeAtMostPerfFeeBpsOfProfit(uint32) (runs: 256, μ: 474134, ~: 474133)
+[PASS] test_Stage3_ExitFee_OnWithdrawalAboveHWM() (gas: 439199)
+[PASS] test_Stage3_HWM_Monotonic() (gas: 725043)
+[PASS] test_Stage3_MidEpochPriceSpike_Reverses_ZeroFee() (gas: 560535)
+[PASS] test_Stage3_RevertIfEpochNotElapsed() (gas: 271692)
+[PASS] test_Stage3_Settle_HandComputedFee() (gas: 557809)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 557.03ms (496.45ms CPU time)
+
+Ran 13 tests for test/Stage1.t.sol:Stage1Test
+[PASS] test_Stage1_NonVaultLP_AddsLiquidityUnaffected() (gas: 49408)
+[PASS] test_Stage1_NonVaultLP_RemovesLiquidityUnaffected() (gas: 18006)
+[PASS] test_Stage1_Oracle_ConsultComputesTWAP() (gas: 132097)
+[PASS] test_Stage1_Oracle_ConsultReturnsInitialTick() (gas: 22475)
+[PASS] test_Stage1_Registry_RevertIfAlreadyRegistered() (gas: 55493)
+[PASS] test_Stage1_Registry_RevertIfInvalidParams() (gas: 131680)
+[PASS] test_Stage1_Registry_RevertIfNotFactory() (gas: 48874)
+[PASS] test_Stage1_Vault_AddLiquiditySuccessWithinMandate() (gas: 61044)
+[PASS] test_Stage1_Vault_RebalanceCountCapAndEpochReset() (gas: 233062)
+[PASS] test_Stage1_Vault_RemovalNeverBlockedEvenInWindDown() (gas: 52593)
+[PASS] test_Stage1_Vault_RevertIfRangeTooNarrow() (gas: 56035)
+[PASS] test_Stage1_Vault_RevertIfRangeTooWide() (gas: 56127)
+[PASS] test_Stage1_Vault_WindDownBlocksAddLiquidity() (gas: 81970)
+Suite result: ok. 13 passed; 0 failed; 0 skipped; finished in 647.15ms (5.87ms CPU time)
+
+Ran 17 tests for test/Stage6.t.sol:Stage6Test
+[PASS] testFuzz_Stage6_DepositWithdraw_Conservation(uint96,uint96) (runs: 256, μ: 381042, ~: 381191)
+[PASS] testFuzz_Stage6_FeeAtMostPerfFeeBpsOfGain(uint32) (runs: 256, μ: 505215, ~: 505887)
+[PASS] test_Stage6_Adversarial_FirstDepositor_InflationAttackMitigated() (gas: 471828)
+[PASS] test_Stage6_Adversarial_HookRegisterOnlyCallableByFactory() (gas: 51010)
+[PASS] test_Stage6_Adversarial_HookSetFactoryOnlyCallableByOwner() (gas: 35196)
+[PASS] test_Stage6_Adversarial_RebalanceSpam_Blocked() (gas: 186732)
+[PASS] test_Stage6_Adversarial_SlashBondOnlyCallableByVault() (gas: 38132)
+[PASS] test_Stage6_Adversarial_TWAPPush_BeforeSettle_Resistant() (gas: 280137)
+[PASS] test_Stage6_Adversarial_UnauthorizedCloseVaultReverts() (gas: 37365)
+[PASS] test_Stage6_Adversarial_UnauthorizedRebalanceReverts() (gas: 41577)
+[PASS] test_Stage6_Adversarial_WithdrawBondPrematurelyReverts() (gas: 129145)
+[PASS] test_Stage6_Adversarial_ZeroDepositReverts() (gas: 41872)
+[PASS] test_Stage6_Drawdown_MultipleBreaches_CappedAtBond() (gas: 492780)
+[PASS] test_Stage6_Invariant_BondNeverNegative() (gas: 605150)
+[PASS] test_Stage6_Invariant_HWM_NonDecreasing() (gas: 651465)
+[PASS] test_Stage6_Invariant_Solvency_HoldingsCoverShares() (gas: 695196)
+[PASS] test_Stage6_Invariant_SumOfClaims_AtMostHoldings() (gas: 293649)
+Suite result: ok. 17 passed; 0 failed; 0 skipped; finished in 679.29ms (631.13ms CPU time)
+
+Ran 7 test suites in 780.20ms (2.24s CPU time): 61 tests passed, 0 failed, 0 skipped (61 total tests)
+
+╭------------------------------------+------------------+------------------+-----------------+----------------╮
+| File                               | % Lines          | % Statements     | % Branches      | % Funcs        |
++=============================================================================================================+
+| src/CuratorVault.sol               | 83.33% (230/276) | 80.59% (299/371) | 60.26% (47/78)  | 91.67% (22/24) |
+|------------------------------------+------------------+------------------+-----------------+----------------|
+| src/MandateHook.sol                | 84.00% (105/125) | 82.69% (129/156) | 45.71% (16/35)  | 68.42% (13/19) |
+|------------------------------------+------------------+------------------+-----------------+----------------|
+| src/VaultFactory.sol               | 96.08% (49/51)   | 90.32% (56/62)   | 58.33% (7/12)   | 87.50% (7/8)   |
+|------------------------------------+------------------+------------------+-----------------+----------------|
+| src/VaultMigrator.sol              | 88.46% (23/26)   | 81.82% (27/33)   | 33.33% (4/12)   | 100.00% (2/2)  |
+|------------------------------------+------------------+------------------+-----------------+----------------|
+| src/libraries/LiquidityAmounts.sol | 37.50% (12/32)   | 30.77% (12/39)   | 11.11% (2/18)   | 42.86% (3/7)   |
+|------------------------------------+------------------+------------------+-----------------+----------------|
+| Total                              | 82.16% (419/510) | 79.12% (523/661) | 49.03% (76/155) | 78.33% (47/60) |
+╰------------------------------------+------------------+------------------+-----------------+----------------╯

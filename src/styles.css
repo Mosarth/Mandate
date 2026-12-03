@@ -1,0 +1,266 @@
+/* Tailwind v4 entry and app-wide design tokens. */
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --font-sans: var(--font-ui);
+  --font-display: var(--font-display-family);
+  --font-mono: var(--font-mono-family);
+}
+
+:root {
+  --radius: 0.55rem;
+  --background: oklch(0.987 0.004 230);
+  --foreground: oklch(0.22 0.018 245);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.018 245);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.018 245);
+  --primary: oklch(0.54 0.145 157);
+  --primary-foreground: oklch(0.99 0.004 145);
+  --secondary: oklch(0.945 0.026 158);
+  --secondary-foreground: oklch(0.32 0.09 157);
+  --muted: oklch(0.96 0.006 230);
+  --muted-foreground: oklch(0.53 0.018 245);
+  --accent: oklch(0.91 0.11 101);
+  --accent-foreground: oklch(0.27 0.04 95);
+  --destructive: oklch(0.59 0.2 25);
+  --destructive-foreground: oklch(0.99 0.004 25);
+  --border: oklch(0.91 0.01 235);
+  --input: oklch(0.91 0.01 235);
+  --ring: oklch(0.63 0.13 157);
+  --chart-1: oklch(0.54 0.145 157);
+  --chart-2: oklch(0.7 0.15 58);
+  --chart-3: oklch(0.62 0.12 235);
+  --chart-4: oklch(0.7 0.14 340);
+  --chart-5: oklch(0.72 0.12 100);
+  --sidebar: oklch(0.205 0.018 245);
+  --sidebar-foreground: oklch(0.96 0.006 230);
+  --font-ui: "DM Sans", "Avenir Next", ui-sans-serif, system-ui, sans-serif;
+  --font-display-family: "Manrope", "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono-family: "IBM Plex Mono", ui-monospace, monospace;
+  --chart-fill: oklch(0.54 0.145 157 / 0.1);
+  --status-good: oklch(0.56 0.14 157);
+  --status-warn: oklch(0.69 0.15 58);
+  --status-bad: oklch(0.59 0.2 25);
+}
+
+.dark {
+  --background: oklch(0.19 0.018 245);
+  --foreground: oklch(0.96 0.006 230);
+  --card: oklch(0.23 0.018 245);
+  --card-foreground: oklch(0.96 0.006 230);
+  --popover: oklch(0.23 0.018 245);
+  --popover-foreground: oklch(0.96 0.006 230);
+  --primary: oklch(0.7 0.13 157);
+  --primary-foreground: oklch(0.19 0.018 245);
+  --secondary: oklch(0.29 0.035 157);
+  --secondary-foreground: oklch(0.9 0.06 157);
+  --muted: oklch(0.27 0.014 245);
+  --muted-foreground: oklch(0.7 0.015 245);
+  --accent: oklch(0.4 0.08 100);
+  --accent-foreground: oklch(0.95 0.02 100);
+  --destructive: oklch(0.62 0.17 25);
+  --destructive-foreground: oklch(0.98 0.01 25);
+  --border: oklch(0.34 0.014 245);
+  --input: oklch(0.34 0.014 245);
+  --ring: oklch(0.7 0.13 157);
+  --chart-1: oklch(0.7 0.13 157);
+  --chart-2: oklch(0.75 0.14 58);
+  --chart-3: oklch(0.72 0.1 235);
+  --chart-4: oklch(0.73 0.12 340);
+  --chart-5: oklch(0.78 0.12 100);
+  --sidebar: oklch(0.16 0.016 245);
+  --sidebar-foreground: oklch(0.96 0.006 230);
+  --chart-fill: oklch(0.7 0.13 157 / 0.12);
+  --status-good: oklch(0.72 0.14 157);
+  --status-warn: oklch(0.77 0.15 58);
+  --status-bad: oklch(0.68 0.17 25);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    min-width: 320px;
+    overflow-x: clip;
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-ui);
+    font-feature-settings: "ss01" on;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+}
+
+.app-sidebar {
+  background: var(--sidebar);
+  color: var(--sidebar-foreground);
+}
+
+.app-brand-mark {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.sidebar-nav-item {
+  color: oklch(0.78 0.012 245);
+}
+
+.sidebar-nav-item:hover,
+.sidebar-nav-item[aria-current="page"] {
+  background: oklch(0.3 0.02 245);
+  color: var(--sidebar-foreground);
+}
+
+.dashboard-chart-grid {
+  stroke: var(--border);
+  stroke-dasharray: 3 5;
+  stroke-width: 1;
+}
+
+.dashboard-chart-area {
+  fill: var(--chart-fill);
+}
+
+.dashboard-chart-line {
+  fill: none;
+  stroke: var(--chart-1);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
+}
+
+.dashboard-chart-dot {
+  fill: var(--card);
+  stroke: var(--chart-1);
+  stroke-width: 3;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+  border-radius: 999px;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.status-pill::before {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 999px;
+  background: currentColor;
+  content: "";
+}
+
+.status-active {
+  background: color-mix(in oklab, var(--status-good) 11%, var(--card));
+  color: var(--status-good);
+}
+
+.status-wind-down {
+  background: color-mix(in oklab, var(--status-warn) 14%, var(--card));
+  color: var(--status-warn);
+}
+
+.status-draft {
+  background: var(--muted);
+  color: var(--muted-foreground);
+}
+
+.avatar-tone-0 {
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+}
+
+.avatar-tone-1 {
+  background: color-mix(in oklab, var(--chart-2) 18%, var(--card));
+  color: var(--chart-2);
+}
+
+.avatar-tone-2 {
+  background: color-mix(in oklab, var(--chart-3) 16%, var(--card));
+  color: var(--chart-3);
+}
+
+.avatar-tone-3 {
+  background: color-mix(in oklab, var(--chart-4) 14%, var(--card));
+  color: var(--chart-4);
+}
+
+.motion-rise {
+  animation: motion-rise 320ms ease-out both;
+}
+
+@keyframes motion-rise {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
